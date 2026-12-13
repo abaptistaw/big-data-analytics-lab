@@ -1,0 +1,2 @@
+benchmarks/*.json -text
+benchmarks/*.csv -text

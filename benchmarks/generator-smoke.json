@@ -1,0 +1,48 @@
+{
+  "kind": "generator_and_sqlite_contract_smoke",
+  "synthetic_data": true,
+  "python": "3.12.16",
+  "note": "No DuckDB inference or storage-format performance measurement. SQLite only validates fixed query outputs against generated source data.",
+  "rows": 100000,
+  "seed": 20261213,
+  "raw_csv_bytes": 6119223,
+  "raw_sha256": "17a8500a8429046c6686006a5ebe357b9f4513e9ec56943b25e04fff099f964a",
+  "controls": {
+    "rows": 100000,
+    "distinct_ids": 100000,
+    "min_id": 1,
+    "max_id": 100000,
+    "companies": 100,
+    "quantity": 649700,
+    "gross_cents": 28264326382,
+    "revenue_cents": 25743728219,
+    "cost_cents": 21493976616,
+    "profit_cents": 4249751603,
+    "negative_sales": 17091,
+    "first_date": "2025-01-01",
+    "last_date": "2025-12-31",
+    "invalid_rows": 0
+  },
+  "query_contracts": {
+    "kpis": {
+      "result_rows": 1,
+      "sha256": "26cab0fcdb510ae36ceefa63580d49c76a0b086b95d8f1944c9683f0fd8b2277"
+    },
+    "monthly": {
+      "result_rows": 12,
+      "sha256": "d29d98bf7db30b50f9533b8a4faf35fedd0cffebb87033e642e517534af21929"
+    },
+    "category_channel": {
+      "result_rows": 24,
+      "sha256": "09a63eb83528a72a63480f60598e3917adfd2bb561db05bc6495d71bfce1bb18"
+    },
+    "company_month": {
+      "result_rows": 8,
+      "sha256": "29deabf879cf7bd228e1edb88a12105d440d1adef25baf778a78c94e9013ab2b"
+    },
+    "top_companies": {
+      "result_rows": 10,
+      "sha256": "aea701e156ce25002af80bc773559e03cef13b1c891e75b4625b1dea415b82e3"
+    }
+  }
+}
